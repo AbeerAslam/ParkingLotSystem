@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ParkingLotSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+580189ec354d359c41450c113b65eb69a8620541")]
 [assembly: System.Reflection.AssemblyProductAttribute("ParkingLotSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ParkingLotSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
